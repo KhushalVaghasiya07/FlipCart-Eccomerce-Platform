@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/orders";
+const API = "https://flipcart-backend-0k5d.onrender.com/api/orders";
 
 
 // CREATE ORDER
